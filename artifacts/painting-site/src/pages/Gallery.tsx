@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { X } from "lucide-react";
+import { X, ExternalLink } from "lucide-react";
 import { PageLayout } from "@/components/PageLayout";
 import { PageHero } from "@/components/PageHero";
 import { SEO } from "@/components/SEO";
@@ -72,6 +72,21 @@ const Gallery = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-smooth group-hover:opacity-100" />
               </button>
             ))}
+          </div>
+
+          <div className="mt-12 flex flex-col items-center gap-4 text-center">
+            <p className="text-sm text-muted-foreground">
+              Want to see even more? Check out the full photo collection on Yelp.
+            </p>
+            <a
+              href="https://www.yelp.com/biz_photos/elite-painting-solutions-vero-beach-2"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 font-display text-sm font-black uppercase tracking-wide text-white shadow-card transition-smooth hover:-translate-y-0.5 hover:shadow-elegant"
+            >
+              View All Photos On Yelp
+              <ExternalLink className="h-4 w-4" />
+            </a>
           </div>
         </div>
       </section>

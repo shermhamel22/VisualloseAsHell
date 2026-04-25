@@ -1,18 +1,13 @@
 import { ArrowRight } from "lucide-react";
 import { services } from "@/data/site";
 import { Link } from "react-router-dom";
-import interiorImg from "@assets/stock_images/interior_painting.jpg";
-import exteriorImg from "@assets/stock_images/exterior_painting.jpg";
-import cabinetImg from "@assets/stock_images/cabinet_refinishing.jpg";
-import commercialImg from "@assets/stock_images/commercial_painting.jpg";
-import pressureImg from "@assets/stock_images/pressure_washing.jpg";
 
 const serviceImages: Record<string, string> = {
-  "interior-painting": interiorImg,
-  "exterior-painting": exteriorImg,
-  "cabinet-refinishing": cabinetImg,
-  "commercial-painting": commercialImg,
-  "pressure-washing": pressureImg,
+  "interior-painting": "/gallery/looks-amazing.jpg",
+  "exterior-painting": "/gallery/storefront.jpg",
+  "cabinet-refinishing": "/gallery/very-nice.jpg",
+  "commercial-painting": "/gallery/finished-product.jpg",
+  "pressure-washing": "/gallery/how-we-do-it.jpg",
 };
 
 export const Services = () => {
@@ -35,6 +30,7 @@ export const Services = () => {
                   alt={s.title}
                   loading="lazy"
                   className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  style={{ filter: "saturate(1.25) contrast(1.08) brightness(1.04)" }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
               </div>
