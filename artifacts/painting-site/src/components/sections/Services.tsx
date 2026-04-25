@@ -3,11 +3,11 @@ import { services } from "@/data/site";
 import { Link } from "react-router-dom";
 
 const serviceImages: Record<string, string> = {
-  "interior-painting": "/gallery/looks-amazing.jpg",
-  "exterior-painting": "/gallery/storefront.jpg",
-  "cabinet-refinishing": "/gallery/very-nice.jpg",
-  "commercial-painting": "/gallery/finished-product.jpg",
-  "pressure-washing": "/gallery/how-we-do-it.jpg",
+  "interior-painting": "/gallery/softening-color.jpg",
+  "exterior-painting": "/gallery/beautiful-new-look.jpg",
+  "cabinet-refinishing": "/gallery/finished-product.jpg",
+  "commercial-painting": "/gallery/how-we-do-it.jpg",
+  "pressure-washing": "/gallery/i-like-it.jpg",
 };
 
 export const Services = () => {

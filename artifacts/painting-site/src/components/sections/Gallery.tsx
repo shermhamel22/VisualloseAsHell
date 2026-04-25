@@ -2,16 +2,16 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const photos = [
-  { src: "/gallery/storefront.jpg", alt: "Freshly painted home exterior in Vero Beach, Florida" },
-  { src: "/gallery/transformation.jpg", alt: "Beautiful interior painting transformation" },
-  { src: "/gallery/beautiful-new-look.jpg", alt: "Beautiful new look — interior repaint" },
-  { src: "/gallery/finished-product.jpg", alt: "Finished painting project — looking good" },
-  { src: "/gallery/amazing.jpg", alt: "Amazing room makeover with fresh paint" },
-  { src: "/gallery/how-about-that.jpg", alt: "Dramatic before-and-after color change" },
-  { src: "/gallery/definite-improvement.jpg", alt: "A definite improvement — professional finish" },
-  { src: "/gallery/brand-new.jpg", alt: "Looks brand new after repaint" },
+  { src: "/gallery/how-about-that.jpg", alt: "Bright, fresh interior repaint with crisp white walls" },
+  { src: "/gallery/definite-improvement.jpg", alt: "A definite improvement — professional interior finish" },
   { src: "/gallery/looks-amazing.jpg", alt: "Looks amazing — Elite Painting Solutions craftsmanship" },
-  { src: "/gallery/all-done.jpg", alt: "All done — finished room with fresh paint" },
+  { src: "/gallery/all-done.jpg", alt: "All done — finished room with a flawless wall finish" },
+  { src: "/gallery/finished.jpg", alt: "Finished room — clean lines and crisp finish" },
+  { src: "/gallery/bad-boy-new-look.jpg", alt: "Bold blue accent wall — brand new look" },
+  { src: "/gallery/very-nice.jpg", alt: "Very nice finish on entryway and trim" },
+  { src: "/gallery/on-the-edge.jpg", alt: "Detail work on a freshly painted porch railing" },
+  { src: "/gallery/ready-to-spray.jpg", alt: "Prepped and masked, ready to spray for a flawless finish" },
+  { src: "/gallery/brand-new.jpg", alt: "Brand new look on a refinished bathtub" },
 ];
 
 export const Gallery = () => {

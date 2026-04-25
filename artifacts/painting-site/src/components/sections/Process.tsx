@@ -1,15 +1,6 @@
-import { useState } from "react";
 import { processSteps } from "@/data/site";
 
 export const Process = () => {
-  const [waveOrigin, setWaveOrigin] = useState<number | null>(null);
-  const [waveKey, setWaveKey] = useState(0);
-
-  const triggerWave = (origin: number) => {
-    setWaveOrigin(origin);
-    setWaveKey((k) => k + 1);
-  };
-
   return (
     <section
       id="process"
@@ -36,29 +27,19 @@ export const Process = () => {
         </div>
 
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {processSteps.map((step, i) => {
-            const distance = waveOrigin === null ? 0 : Math.abs(i - waveOrigin);
-            const isWaving = waveOrigin !== null;
-            return (
-              <div
-                key={step.n}
-                onMouseEnter={() => triggerWave(i)}
-                className="group relative rounded-2xl border border-white/10 bg-white/[0.04] p-7 backdrop-blur-sm transition-smooth hover:-translate-y-1 hover:border-primary/40 hover:bg-white/[0.08]"
-              >
-                <div
-                  key={`${i}-${waveKey}`}
-                  className={`mb-4 inline-block font-display text-6xl font-black text-primary/40 transition-smooth group-hover:text-primary ${
-                    isWaving ? "animate-process-wave" : ""
-                  }`}
-                  style={{ animationDelay: `${distance * 110}ms` }}
-                >
-                  {step.n}
-                </div>
-                <h3 className="heading-display text-2xl">{step.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-white/70">{step.text}</p>
+          {processSteps.map((step, i) => (
+            <div
+              key={step.n}
+              className="group relative rounded-2xl border border-white/10 bg-white/[0.04] p-7 backdrop-blur-sm transition-smooth hover:-translate-y-1 hover:border-primary/40 hover:bg-white/[0.08]"
+              style={{ animationDelay: `${i * 100}ms` }}
+            >
+              <div className="mb-4 font-display text-6xl font-black text-primary/40 transition-smooth group-hover:text-primary">
+                {step.n}
               </div>
-            );
-          })}
+              <h3 className="heading-display text-2xl">{step.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-white/70">{step.text}</p>
+            </div>
+          ))}
         </div>
       </div>
     </section>
